@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import Image from "next/image";
+import { Analytics } from "@vercel/analytics/next"
 import {
   ArrowLeft,
   ArrowRight,
@@ -144,6 +145,7 @@ export default function TripReportPage() {
               <MapPin size={14} /> SEA TO SKY
             </span>
           </div>
+          <Analytics />
 
           <div className="stats-grid" aria-label="Trip statistics">
             <div className="stat">
