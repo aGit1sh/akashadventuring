@@ -134,7 +134,7 @@ export default function TripReportPage() {
           <h1 className="report-title">
             Tricouni
             <br />
-            <span>Peak</span>
+            <span>Peak Preview</span>
           </h1>
 
           <div className="report-meta">
