@@ -20,6 +20,7 @@ import {
   Sunrise,
 } from "lucide-react";
 import ElevationChart from "./ElevationChart";
+import TripSignature from "./TripSignature";
 import { parseGPXData, TrailPoint } from "../lib/gpxParser";
 import { tripPhotos } from "../lib/trip";
 
@@ -121,7 +122,7 @@ export default function TripReportPage() {
         <div className="report-content">
           <Link className="back-link" href="/" aria-label="Back to all trip reports">
             <ArrowLeft size={15} strokeWidth={1.8} />
-            <span>FIELD NOTES</span>
+            <span>BACK</span>
           </Link>
 
           <div className="report-kicker">
@@ -253,15 +254,31 @@ From there, we had to ascend yet another boulder field but we arrived at the top
             <p>
 Just below the summit is one last tricky scramble. There’s either a dusty, worn-down route up on the right of the ridge or a slabby way up the very crest of the ridge. While the crest of the ridge isn’t as steep, you have to be very careful with your handholds. The summit itself kind of just came right out of nowhere. After finishing that move, I looked up expecting to see a bunch of scrambling left but was left standing only 2m below the summit. We all had a big cheer at the top and I did a fun traverse over to the second (east) peak which I found to be slightly shorter than the first (west) peak. We all took 10 minutes calling our parents with the 3 bars we had up there and then headed down to have lunch at the plateau where we left our bags.       
             </p>
-          </section>
 
+            <h2>Heading down</h2>
+
+            <p>
+The descent was a lot more straightforward than the ascent, mostly because we had the routefinding sorted out. Luckily, this time there were no bears up in the treeline!
+          </p>
+          <p>
+            We continued all the way down to Reflection Lake and took a short break before speeding down past the other lakes. We took the path on the other side on the way down and it turned out to be a huge mistake. It was insanely muddy and all of us got our shoes and pants thoroughly soiled and mucked up. 
+          </p>
+          <p>
+            However, we did see two cute little bear cubs on the way back: we rounded a corner and just caught them dashing back into the trees. We made a big ruckus after that and were all on edge for if their mama came rushing at us. Luckily, we got all the way down without seeing any other big creatures. 
+          </p>
+          <p>
+            This trip was truly one of my all-time favourites. There were so many firsts on it: first VOC hike, first time leading a trip with the VOC, first hike in SWBC, first scramble/peak in SWBC, first time seeing more than 1 bear on a hike, first time getting our vehicle stuck—it was crazy! Honestly, the experience itself was so insane and memorable that it’s really the only thing I remember when I think of this hike (I can’t hardly remember the views even though they were great). I set the bar really high with this hike and I know it’ll take quite the adventure to beat it, but it’s a challenge that I will accept any day of the year! I can’t wait to see all the adventures I go on with the VOC.
+          </p>
+          <TripSignature />
+          </section>
+{/* 
           <aside className="field-note">
             <Sunrise size={18} />
             <div>
               <span>FIELD NOTE</span>
               <p>Start early. The loop is long, and the alpine weather can turn quickly.</p>
             </div>
-          </aside>
+          </aside> */}
         </div>
       </article>
 

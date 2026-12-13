@@ -250,6 +250,30 @@ button {
   line-height: 1.9;
 }
 
+.trip-signature {
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.trip-signature p {
+  margin: 0;
+  color: #c3d0ce;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.trip-signature .trip-signature-name {
+  margin-top: 5px;
+  color: var(--ice);
+  font-family: var(--font-detail);
+  font-size: 10px;
+  font-style: normal;
+  letter-spacing: 0.08em;
+}
+
 .story-photo {
   margin: 28px 0 33px;
 }
