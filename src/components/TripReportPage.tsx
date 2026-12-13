@@ -134,7 +134,7 @@ export default function TripReportPage() {
           <h1 className="report-title">
             Tricouni
             <br />
-            <span>Peak Preview</span>
+            <span>Peak</span>
           </h1>
 
           <div className="report-meta">
@@ -166,7 +166,8 @@ export default function TripReportPage() {
           </div>
 
           <section className="story-section">
-            <div className="section-index">00 <span>CONTEXT</span></div>
+            {/* <div className="section-index">00 <span>CONTEXT</span></div> */}
+            <h2>Context</h2>
             <p>
               It was the first week of uni at UBC for me!!! The energy was high, I was feeling adventurous, and I decided to LEAD a hike on the fifth day of having a VOC membership—that too, a class 3 scramble. It was undoubtedly audacious given I had NEVER done a hike in SWBC before and had never even done a hike with the VOC before, but I couldn’t care less and decided to start my VOC journey off with a bang (and boy it was a bang)!!!
             </p>
@@ -176,7 +177,7 @@ export default function TripReportPage() {
             <p>
               By the pre-trip meeting, we had a healthy list of 9 people and room for 5 passengers with all the drivers. Only 7 people ended up joining the meeting and by the time all the logistics were set, we had a nice group of 6 going.
             </p>
-            <div className="section-index">01 <span>THE APPROACH</span></div>
+            {/* <div className="section-index">01 <span>THE APPROACH</span></div> */}
             <h2>Getting out there</h2>
             <p>
               We all met up at 4am on gameday and set off in two vehicles: I and Nolan went in a truck and the other four went in an SUV. Us two left behind the other four and we assumed they were ahead of us the whole way (a small assumption with BIG consequences). 
@@ -222,7 +223,7 @@ export default function TripReportPage() {
 Eventually, we got to the first of three lakes on our route: Pendant Lake. It was a beautiful alpine lake which I would have loved to swim in at the end, but it got cloudy later in the day so we decided against it. From there, we passed by a campsite and then reached the smaller Spearpoint Lake. The trail goes past a waterfall and up a steep dirt slope before reaching the last and most beautiful lake: Reflection Lake. 
             </p>
 
-            <div className="section-index">02 <span>THE SUMMIT</span></div>
+            {/* <div className="section-index">02 <span>THE SUMMIT</span></div> */}
             <h2>Boulder fields</h2>
             <p>
 We traversed around the left edge of the lake before ascending up a mix of grass and scree for a while. Eventually, we entered a wide gulley which we ascended up for a while. Be sure to stay in the bottom of the gulley for the way up. There are many paths that take the far left edge of the gulley, but they don’t lead to the right exit. As we continued up, we eventually reached a fairly-obvious weakness in the cliff band to our right. It is a crumbly grass/dirt path up a steep chute. The presence of grass made it easier to climb as it made a bunch of little steps we could easily walk up on. 
